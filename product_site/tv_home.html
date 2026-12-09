@@ -9,6 +9,7 @@
         <title>YTV: All Things Television Shows</title>
 
         <script src="js/posters.js" defer></script>
+        <script src="js/feedback.js" defer></script>
         <!-- Link to external stylesheet -->
         <link rel="stylesheet" href="css/styling.css">
 
@@ -94,7 +95,7 @@
         </table>
         <hr /> 
         <h2>Add to Our Page</h2>
-        <form>
+        <form id="feedback-form">
             <label for="username"><strong>Username:</strong></label><br>
             <input type="text" id="username" name="username"><br>
             <br />
@@ -119,6 +120,7 @@
             <label for="Feedback"><strong>Any Feedback For The Page:</strong></label><br>
             <input type="text" id="Feedback" name="Feedback"><br>
             <input type="submit" value="Submit">
+            <p id="message"></p>
           </form>
 
           <hr />
